@@ -16,6 +16,7 @@ function App() {
     <Router>
       
       <nav className='c-menu'>
+        <Link to= "/home">Home</Link>
         <Link to= "/favoritos">Favoritos</Link>
       <Link to= "/original">Original</Link>
       <Link to= "/informativa">Informativa</Link>
@@ -24,7 +25,7 @@ function App() {
       </nav>
       
         <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/Home" element={<Home />} />
         <Route path="/favoritos" element={<Favoritos />} />
         <Route path="/original" element={<Original />} />
         <Route path="/informativa" element={<Informativa />} />
